@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "d7c4a7bba37062e3a6cca94c2121fc375ae5235f0d32da5a47a106bc00caf94d",
+    "description": "",
+    "generation_timestamp": "2026-11-10T15:55:35.643615+00:00"
+  },
+  "application_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/webserver_daylight/application_settings.json",
+  "encoded_output_streams": [
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/webserver_daylight/encoder_sink0.json",
+      "masking": "",
+      "osd": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/webserver_daylight/osd_sink0.json",
+      "stream_id": "sink0"
+    }
+  ],
+  "iq_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/webserver_daylight/iq_settings.json",
+  "sensor_config": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/webserver_daylight/sensor_config.json",
+  "stabilizer_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/webserver_daylight/stabilizer_settings.json"
+}

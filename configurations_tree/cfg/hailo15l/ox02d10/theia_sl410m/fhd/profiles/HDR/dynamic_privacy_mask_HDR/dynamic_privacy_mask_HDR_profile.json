@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "a30dc02c766737a61a3b96d78c6d6c284bb4fbf8f76e3d11bc0899ca71d44ca4",
+    "description": "",
+    "generation_timestamp": "2026-12-09T14:21:56.527859+00:00"
+  },
+  "application_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/application_settings.json",
+  "encoded_output_streams": [
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/encoder_sink0.json",
+      "masking": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/masking_sink0.json",
+      "osd": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/osd_sink0.json",
+      "stream_id": "sink0"
+    },
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/encoder_sink1.json",
+      "masking": "",
+      "osd": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/osd_sink1.json",
+      "stream_id": "dpm_sink1"
+    }
+  ],
+  "iq_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/iq_settings.json",
+  "sensor_config": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/sensor_config.json",
+  "stabilizer_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/stabilizer_settings.json"
+}

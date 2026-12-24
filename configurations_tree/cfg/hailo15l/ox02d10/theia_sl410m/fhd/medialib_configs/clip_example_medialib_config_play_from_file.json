@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "cb560a3dbf0b701af821c27c4776eec16db7a1382fa72f0553630ee9755c55cb",
+    "description": "",
+    "generation_timestamp": "2026-12-09T14:21:56.307217+00:00"
+  },
+  "backup_folder_path": "/etc/imaging/cfg/backups/clip_example_play_from_file",
+  "default_profile": "PlayFromFile",
+  "profiles": [
+    {
+      "config_file": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/clip_example_play_from_file_profile.json",
+      "name": "PlayFromFile"
+    }
+  ]
+}

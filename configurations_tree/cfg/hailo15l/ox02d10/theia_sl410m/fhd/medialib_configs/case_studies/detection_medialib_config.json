@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "0aa843a3b95fe5df93195a0b16067fbbc87860e6c5d1a4a0be16d847ba44c2cc",
+    "description": "",
+    "generation_timestamp": "2026-12-09T14:21:56.308342+00:00"
+  },
+  "backup_folder_path": "/etc/imaging/cfg/backups/detection",
+  "default_profile": "Daylight",
+  "profiles": [
+    {
+      "config_file": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/detection_daylight/detection_daylight_profile.json",
+      "name": "Daylight"
+    },
+    {
+      "config_file": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/detection_HDR/detection_HDR_profile.json",
+      "name": "High_Dynamic_Range"
+    }
+  ]
+}

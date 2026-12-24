@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "154dffe4455bd441d0e9b28f625799f2cf09f841a4882b7930f5503b80d61e70",
+    "description": "",
+    "generation_timestamp": "2026-12-09T14:21:56.367053+00:00"
+  },
+  "application_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/single_stream_HDR/application_settings.json",
+  "encoded_output_streams": [
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/single_stream_HDR/encoder_sink0.json",
+      "masking": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/single_stream_HDR/masking_sink0.json",
+      "osd": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/single_stream_HDR/osd_sink0.json",
+      "stream_id": "sink0"
+    }
+  ],
+  "iq_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/single_stream_HDR/iq_settings.json",
+  "sensor_config": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/single_stream_HDR/sensor_config.json",
+  "stabilizer_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/single_stream_HDR/stabilizer_settings.json"
+}

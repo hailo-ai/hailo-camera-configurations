@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "a509115976d808ee5c0ec0920ae5dbd77e53e35ba40958d7708f76ab9b03a0d0",
+    "description": "",
+    "generation_timestamp": "2026-11-10T15:55:35.565488+00:00"
+  },
+  "application_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/application_settings.json",
+  "encoded_output_streams": [
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/encoder_sink0.json",
+      "masking": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/masking_sink0.json",
+      "osd": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/osd_sink0.json",
+      "stream_id": "sink0"
+    },
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/encoder_sink1.json",
+      "masking": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/masking_sink1.json",
+      "osd": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/osd_sink1.json",
+      "stream_id": "sink1"
+    }
+  ],
+  "iq_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/iq_settings.json",
+  "sensor_config": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/sensor_config.json",
+  "stabilizer_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/stabilizer_settings.json"
+}

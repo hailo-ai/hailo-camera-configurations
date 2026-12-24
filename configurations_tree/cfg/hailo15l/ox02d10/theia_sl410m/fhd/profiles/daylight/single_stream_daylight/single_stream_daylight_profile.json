@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "0bf08ebb1ec94e6301d2bc98d728d1cbd458f1a800913039c81b53e7921df11b",
+    "description": "",
+    "generation_timestamp": "2026-12-09T14:21:56.697416+00:00"
+  },
+  "application_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/single_stream_daylight/application_settings.json",
+  "encoded_output_streams": [
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/single_stream_daylight/encoder_sink0.json",
+      "masking": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/single_stream_daylight/masking_sink0.json",
+      "osd": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/single_stream_daylight/osd_sink0.json",
+      "stream_id": "sink0"
+    }
+  ],
+  "iq_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/single_stream_daylight/iq_settings.json",
+  "sensor_config": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/single_stream_daylight/sensor_config.json",
+  "stabilizer_settings": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/single_stream_daylight/stabilizer_settings.json"
+}

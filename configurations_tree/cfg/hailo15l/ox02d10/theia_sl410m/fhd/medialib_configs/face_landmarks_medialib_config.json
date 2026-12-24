@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "7cbeb38d73c687c8e1f5180c12f50e08574f37125d9df45ddeb80d91f4260d92",
+    "description": "",
+    "generation_timestamp": "2026-12-09T14:21:56.306966+00:00"
+  },
+  "backup_folder_path": "/etc/imaging/cfg/backups/face_landmarks",
+  "default_profile": "Daylight",
+  "profiles": [
+    {
+      "config_file": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/daylight/face_landmarks_daylight/face_landmarks_daylight_profile.json",
+      "name": "Daylight"
+    },
+    {
+      "config_file": "/etc/imaging/cfg/hailo15l/ox02d10/theia_sl410m/fhd/profiles/HDR/face_landmarks_HDR/face_landmarks_HDR_profile.json",
+      "name": "High_Dynamic_Range"
+    }
+  ]
+}

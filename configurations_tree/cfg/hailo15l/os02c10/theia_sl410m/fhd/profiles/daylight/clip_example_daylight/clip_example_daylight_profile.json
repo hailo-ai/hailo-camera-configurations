@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "613942cd2fed581ee470b3d64e7444e7014149483c3b928b311bc1ec1d2548bd",
+    "description": "",
+    "generation_timestamp": "2026-11-10T15:55:35.594709+00:00"
+  },
+  "application_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/application_settings.json",
+  "encoded_output_streams": [
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/encoder_highres.json",
+      "masking": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/masking_highres.json",
+      "osd": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/osd_highres.json",
+      "stream_id": "HighRes"
+    },
+    {
+      "encoding": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/encoder_vga.json",
+      "masking": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/masking_vga.json",
+      "osd": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/osd_vga.json",
+      "stream_id": "VGA"
+    }
+  ],
+  "iq_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/iq_settings.json",
+  "sensor_config": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/sensor_config.json",
+  "stabilizer_settings": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/stabilizer_settings.json"
+}

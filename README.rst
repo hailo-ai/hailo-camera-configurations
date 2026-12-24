@@ -22,7 +22,7 @@ The Hailo Camera Configurations repository provides camera configurations for Ha
 Highlights
 ----------
 * Camera configuration files for Hailo-15H and Hailo-15L devices
-* Sensor configurations for various camera modules (Examples: IMX678, IMX675, IMX664, IMX715, IMX307, IMX662)
+* Sensor configurations for various camera modules (Examples: IMX678, IMX675, IMX664, IMX715, IMX307, IMX662, OS02C10, OS02H10, OX02D10)
 * Application profiles (daylight, HDR, lowlight, IR)
 * Migration rules and validation schemas
 

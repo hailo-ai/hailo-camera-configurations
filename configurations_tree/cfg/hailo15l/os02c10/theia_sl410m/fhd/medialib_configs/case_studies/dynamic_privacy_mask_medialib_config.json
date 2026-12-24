@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "c853e7daab93dda74da47d5b55250af240179a3d4f9b1f2f439f76adc4a750af",
+    "description": "",
+    "generation_timestamp": "2026-11-17T10:43:28.812092+00:00"
+  },
+  "backup_folder_path": "",
+  "default_profile": "Daylight",
+  "profiles": [
+    {
+      "config_file": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/daylight/dynamic_privacy_mask_daylight/dynamic_privacy_mask_daylight_profile.json",
+      "name": "Daylight"
+    },
+    {
+      "config_file": "/etc/imaging/cfg/hailo15l/os02c10/theia_sl410m/fhd/profiles/HDR/dynamic_privacy_mask_HDR/dynamic_privacy_mask_HDR_profile.json",
+      "name": "High_Dynamic_Range"
+    }
+  ]
+}

@@ -61,13 +61,13 @@ show_help() {
     echo "Usage: setup_hailo_sensor.sh [OPTIONS]"
     echo
     echo "Description:"
-    echo "  This script automatically detects the IMX sensor connected to the system"
+    echo "  This script automatically detects the sensor connected to the system"
     echo "  and configures the appropriate medialib settings by creating a symlink"
     echo "  to the sensor-specific configuration directory."
     echo
     echo "  The script will:"
     echo "  1. Detect the Hailo architecture (Hailo-15 or Hailo-15L) to set default project"
-    echo "  2. Detect the connected IMX sensor"
+    echo "  2. Detect the connected sensor"
     echo "  3. Remove the existing medialib_configs symlink in /etc/imaging/cfg/"
     echo "  4. Create a new symlink pointing to the sensor-specific configuration"
     echo
@@ -110,26 +110,15 @@ while [ $# -gt 0 ]; do
     esac
 done
 
-# Function to find sensor name by looking through video4linux subdevices
+# Model of the first camera-sensor media entity ("- entity N: <model> <bus>-<addr> ...")
 find_sensor_name() {
-    for entry in /sys/class/video4linux/*/name; do
-        if [ -f "$entry" ]; then
-            name=$(cat "$entry")
-            if echo "$name" | grep -q "imx"; then
-                # Extract the part before the first space
-                echo "$name" | cut -d' ' -f1
-                return 0
-            fi
-        fi
-    done
-    echo ""
-    return 1
+    media-ctl -p | awk '/^- entity/ { name = $4 } /subtype Sensor/ { print name; exit }'
 }
 
 # Find the sensor name
 SENSOR_NAME=$(find_sensor_name)
 if [ -z "$SENSOR_NAME" ]; then
-    echo "Error: No IMX sensor found"
+    echo "Error: No supported sensor found"
     exit 1
 fi
 echo "Found sensor: $SENSOR_NAME"

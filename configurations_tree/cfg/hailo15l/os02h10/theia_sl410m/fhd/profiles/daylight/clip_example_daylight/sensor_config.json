@@ -1,0 +1,27 @@
+{
+  "version": "1.1.0",
+  "metadata": {
+    "architecture": "hailo15l",
+    "content_hash": "150294521496bb1a23d01192d865ae2cd25998c8058e776f0d00f18b3add4fd5",
+    "description": "",
+    "generation_timestamp": "2026-12-09T14:22:34.299707+00:00"
+  },
+  "input_video": {
+    "resolution": {
+      "framerate": 30,
+      "height": 1080,
+      "width": 1920
+    },
+    "sensor_id": "SENSOR_0"
+  },
+  "sensor_calibration_file": "/etc/imaging/cfg/hailo15l/os02h10/theia_sl410m/fhd/profiles/daylight/clip_example_daylight/calib.json",
+  "sensor_configuration": {
+    "af_i2c_addr": "0x0",
+    "af_i2c_bus": -1,
+    "drv": "HAILO_OS02H10_OX02D10.drv",
+    "mode": 0,
+    "name": "os02h10",
+    "pixel_mode": 0,
+    "sensor_only": 0
+  }
+}
